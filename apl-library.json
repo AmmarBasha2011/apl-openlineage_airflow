@@ -1,20 +1,20 @@
 {
-  "name": "openlineage_airflow",
-  "package": "openlineage-airflow",
-  "version": "1.0.0",
-  "title": "مكتبة openlineage_airflow — مكتبة openlineage للغة APL للغة APL",
-  "description": "مكتبة openlineage للغة APL. كلمات عربية للغة APL تلف حزمة openlineage.",
-  "entry": "openlineage_airflow_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openlineage-airflow"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openlineage_airflow"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openlineage_airflow"
+ "name": "openlineage_airflow",
+ "package": "openlineage-airflow",
+ "version": "1.0.0",
+ "title": "مكتبة openlineage_airflow للغة APL",
+ "description": "مكتبة openlineage للغة APL. كلمات عربية للغة APL تلف حزمة openlineage.",
+ "entry": "openlineage_airflow_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openlineage-airflow"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openlineage_airflow"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openlineage_airflow"
 }
